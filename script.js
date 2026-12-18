@@ -111,3 +111,5 @@ var PIN='3789',buf='',hid=0,lk=document.getElementById('lock'),dots=document.get
  drawDots();
 load();render();
 })();
+
+if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
